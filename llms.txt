@@ -1,10 +1,10 @@
 # sheet-xlsx
 
-> . Part of the WyattAu estate: https://wyattsnotes.wyattau.com
+> XLSX codec: workbook, worksheets, shared strings, styles, calc chain. Part of the WyattAu estate: https://wyattsnotes.wyattau.com
 
 ## Crates
 
-- [sheet-xlsx](https://docs.rs/sheet-xlsx): v?, 
+- [sheet-xlsx](https://docs.rs/sheet-xlsx): v0.1.4, XLSX codec: workbook, worksheets, shared strings, styles, calc chain
 
 ## Docs
 
